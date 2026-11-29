@@ -6,6 +6,7 @@
   <title>CLF-C02 Local Mock</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="quick-weakness-review.css">
   <link rel="stylesheet" href="study-enhancements.css">
   <link rel="stylesheet" href="explanation-guide.css">
 </head>
@@ -56,6 +57,11 @@
       </div>
 
       <div id="dashboardOverview" class="dashboard-overview"></div>
+      <section class="dashboard-panel" id="quickWeaknessPanel">
+        <div class="dashboard-panel-head"><div><h3>Quick Weakness Review — สรุปจุดอ่อนก่อนสอบ</h3><p class="muted">Local Mock Set 1–16 · อ่านทวนจากข้อผิดจริง พร้อมตัวอย่างสั้น ๆ</p></div></div>
+        <div id="quickWeaknessReview"></div>
+      </section>
+
 
       <section class="dashboard-panel prestudy-panel">
         <div class="dashboard-panel-head">
@@ -376,5 +382,6 @@
   <script src="infographics.js"></script>
   <script src="dashboard-vocabulary.js"></script>
   <script src="dashboard-set-count-patch.js"></script>
+  <script src="quick-weakness-review.js"></script>
 </body>
 </html>
