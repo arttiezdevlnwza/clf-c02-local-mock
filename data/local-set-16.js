@@ -939,4 +939,6 @@
     [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
   }
   window.buildClfLocalExamSet(16, mixed);
+  const completedSet = (window.QUIZ_SETS || []).find(set => set.id === 'local-set-16');
+  if (completedSet) { completedSet.historicalAnswered = 65; completedSet.historicalScore = 51; }
 })();
